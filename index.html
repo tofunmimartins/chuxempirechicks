@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>ChuxEmpire | Premium Day-Old Chicks, Poults & Hatchery Supplies</title>
+    <meta name="description" content="ChuxEmpire is your premier hatchery supplier for healthy day-old broiler chicks, layer chicks, turkey poults, ducks, and poultry equipment. Order online today.">
+    <meta name="keywords" content="ChuxEmpire, Day Old Chicks, Turkey Poults, Poultry Farm, Broilers, Layers, Hatchery Nigeria, Day Old Turkeys">
+    <meta name="author" content="ChuxEmpire">
+    <meta property="og:title" content="ChuxEmpire - Quality Day-Old Poultry Supplies">
+    <meta property="og:description" content="Healthy, vaccinated, and high-yield day-old chicks, turkey poults, and poultry services.">
+    <meta property="og:type" content="website">
+
+    <!-- Dynamic SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230D6EFD'/><text x='50%' y='68%' font-family='Arial, sans-serif' font-weight='900' font-size='42' fill='%23FFFFFF' text-anchor='middle'>CE</text></svg>">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --brand-blue: #0D6EFD;
+            --brand-dark-blue: #0A369D;
+            --brand-white: #FFFFFF;
+            --fading-black: rgba(18, 18, 18, 0.85);
+            --fading-black-dark: rgba(10, 10, 10, 0.92);
+            --light-bg: #F4F7F6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #2D3748;
+            background-color: var(--light-bg);
+            overflow-x: hidden;
+        }
+
+        /* Color Utility Classes */
+        .bg-brand-blue { background-color: var(--brand-blue) !important; }
+        .bg-brand-dark-blue { background-color: var(--brand-dark-blue) !important; }
+        .text-brand-blue { color: var(--brand-blue) !important; }
+        .text-fading-black { color: #121212 !important; }
+
+        /* Custom Buttons */
+        .btn-chux-primary {
+            background-color: var(--brand-blue);
+            color: var(--brand-white);
+            font-weight: 700;
+            padding: 12px 30px;
+            border-radius: 50px;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+        }
+        .btn-chux-primary:hover {
+            background-color: var(--brand-dark-blue);
+            color: var(--brand-white);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+        }
+
+        .btn-chux-outline {
+            border: 2px solid var(--brand-white);
+            color: var(--brand-white);
+            font-weight: 700;
+            padding: 10px 28px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+        .btn-chux-outline:hover {
+            background-color: var(--brand-white);
+            color: var(--brand-blue);
+        }
+
+        /* Logo Styling */
+        .brand-logo {
+            font-weight: 900;
+            font-size: 1.6rem;
+            letter-spacing: 0.5px;
+        }
+        .brand-logo .empire-tag {
+            color: var(--brand-blue);
+        }
+
+        /* Dynamic Background with Day-Old Chicks Pattern */
+        .hero-banner {
+            background: linear-gradient(var(--fading-black), var(--fading-black-dark)), 
+                        url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            color: var(--brand-white);
+            padding: 140px 0 110px 0;
+            position: relative;
+        }
+
+        .page-header {
+            background: linear-gradient(var(--fading-black), var(--fading-black-dark)), 
+                        url('https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            color: var(--brand-white);
+            padding: 75px 0;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: var(--fading-black-dark);
+            padding: 15px 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            border-bottom: 2px solid var(--brand-blue);
+        }
+        .navbar-dark .navbar-nav .nav-link {
+            color: var(--brand-white);
+            font-weight: 600;
+            margin: 0 8px;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+        .navbar-dark .navbar-nav .nav-link:hover,
+        .navbar-dark .navbar-nav .nav-link.active {
+            color: var(--brand-blue) !important;
+        }
+
+        /* Custom Cards */
+        .custom-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            background: #fff;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+        .custom-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .icon-box {
+            width: 70px;
+            height: 70px;
+            background-color: rgba(13, 110, 253, 0.1);
+            color: var(--brand-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        /* Single Page App Section Switching */
+        .page-section {
+            display: none;
+        }
+        .page-section.active {
+            display: block;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0A0A0A;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        footer a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        footer a:hover {
+            color: var(--brand-blue);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" onclick="navigateTo('home')">
+                <span class="p-2 bg-brand-blue rounded-3 text-white fw-bold"><i class="fa-solid fa-egg"></i></span>
+                <span class="brand-logo text-white">CHUX<span class="empire-tag">EMPIRE</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" id="nav-home" onclick="navigateTo('home')">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-about" onclick="navigateTo('about')">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-service" onclick="navigateTo('service')">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-portfolio" onclick="navigateTo('portfolio')">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" id="nav-contact" onclick="navigateTo('contact')">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button class="btn btn-chux-primary btn-sm" onclick="navigateTo('contact')">Book Order</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main>
+
+        <!-- 1. HOME PAGE -->
+        <section id="page-home" class="page-section active">
+            <!-- Hero Banner -->
+            <div class="hero-banner">
+                <div class="container text-center text-lg-start">
+                    <div class="row align-items-center">
+                        <div class="col-lg-7">
+                            <span class="badge bg-brand-blue text-white fw-bold px-3 py-2 mb-3 text-uppercase rounded-pill">Premier Hatchery & Poultry Depot</span>
+                            <h1 class="display-3 fw-bold text-white mb-3">
+                                Healthy Day-Old <span class="text-brand-blue">Chicks</span> & Turkey Poults
+                            </h1>
+                            <p class="lead mb-4 opacity-90">
+                                ChuxEmpire delivers fully vaccinated, high-yield, premium day-old broilers, layers, turkey poults, and ducks directly from our hatcheries to your farm.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                                <button class="btn btn-chux-primary" onclick="navigateTo('portfolio')">View Available Stock</button>
+                                <button class="btn btn-chux-outline" onclick="navigateTo('contact')">Get Quick Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Highlights Bar -->
+            <div class="bg-brand-dark-blue py-4 text-white">
+                <div class="container">
+                    <div class="row text-center g-3">
+                        <div class="col-6 col-md-3">
+                            <i class="fa-solid fa-virus-slash text-brand-blue fs-2 mb-2 bg-white p-2 rounded-circle"></i>
+                            <h6 class="mb-0 fw-bold">100% Vaccinated</h6>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <i class="fa-solid fa-truck-fast text-brand-blue fs-2 mb-2 bg-white p-2 rounded-circle"></i>
+                            <h6 class="mb-0 fw-bold">Safe Logistics Delivery</h6>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <i class="fa-solid fa-shield-heart text-brand-blue fs-2 mb-2 bg-white p-2 rounded-circle"></i>
+                            <h6 class="mb-0 fw-bold">High Survival Rate</h6>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <i class="fa-solid fa-headset text-brand-blue fs-2 mb-2 bg-white p-2 rounded-circle"></i>
+                            <h6 class="mb-0 fw-bold">Veterinary Support</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Categories -->
+            <div class="py-5 my-4">
+                <div class="container">
+                    <div class="text-center mb-5">
+                        <h6 class="text-brand-blue fw-bold text-uppercase">What We Offer</h6>
+                        <h2 class="display-6 fw-bold">Top Hatchery Products</h2>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="custom-card">
+                                <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Day Old Broilers">
+                                <div class="p-4 text-center">
+                                    <h4 class="fw-bold mb-2">Day-Old Broilers</h4>
+                                    <p class="text-muted">Fast-growing, heavy-breed Cobb 500 & Ross 308 chicks optimized for rapid meat weight.</p>
+                                    <button class="btn btn-outline-primary btn-sm rounded-pill fw-bold w-100" onclick="navigateTo('portfolio')">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="custom-card">
+                                <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Turkey Poults">
+                                <div class="p-4 text-center">
+                                    <h4 class="fw-bold mb-2">Foreign Turkey Poults</h4>
+                                    <p class="text-muted">Nicholas White & Hybrid Converter turkey poults with high disease resistance.</p>
+                                    <button class="btn btn-outline-primary btn-sm rounded-pill fw-bold w-100" onclick="navigateTo('portfolio')">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="custom-card">
+                                <img src="https://images.unsplash.com/photo-1598965402089-897ce52e8355?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Day Old Layers">
+                                <div class="p-4 text-center">
+                                    <h4 class="fw-bold mb-2">Day-Old Layers</h4>
+                                    <p class="text-muted">High-yield Isa Brown & Black Nera chicks proven for maximum egg production.</p>
+                                    <button class="btn btn-outline-primary btn-sm rounded-pill fw-bold w-100" onclick="navigateTo('portfolio')">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call To Action -->
+            <div class="bg-brand-blue py-5 text-white">
+                <div class="container text-center py-3">
+                    <h2 class="display-6 fw-bold mb-3">Planning Your Next Farm Restock?</h2>
+                    <p class="lead mb-4 opacity-90">Pre-order your day-old chicks and turkeys to lock in guaranteed delivery schedules.</p>
+                    <button class="btn btn-chux-outline btn-lg" onclick="navigateTo('contact')">Contact Hatchery Representative</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT US PAGE -->
+        <section id="page-about" class="page-section">
+            <div class="page-header text-center">
+                <div class="container">
+                    <h1 class="display-4 fw-bold text-uppercase">About <span class="text-brand-blue">ChuxEmpire</span></h1>
+                    <p class="lead opacity-75">Your Trusted Partner in High-Quality Poultry Production</p>
+                </div>
+            </div>
+            <div class="py-5">
+                <div class="container">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-6">
+                            <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded-4 shadow" alt="ChuxEmpire Hatchery">
+                        </div>
+                        <div class="col-lg-6">
+                            <h6 class="text-brand-blue fw-bold text-uppercase">Who We Are</h6>
+                            <h2 class="display-6 fw-bold mb-4">Empowering Farmers with Quality Day-Old Poultry</h2>
+                            <p class="text-muted"><strong>ChuxEmpire</strong> is a registered livestock and hatchery enterprise specializing in hatching and supplying premium day-old chicks, turkey poults, ducks, and specialized poultry feeds.</p>
+                            <p class="text-muted">We adhere to modern bio-security standards and strict vaccination routines before dispatching birds, ensuring high mortality resistance and profitable returns for commercial poultry farmers.</p>
+                            
+                            <div class="row pt-3 g-3 text-center">
+                                <div class="col-4">
+                                    <div class="p-3 bg-white rounded-3 shadow-sm">
+                                        <h3 class="fw-bold text-brand-blue mb-0">98%+</h3>
+                                        <small class="fw-bold">Survival Rate</small>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="p-3 bg-white rounded-3 shadow-sm">
+                                        <h3 class="fw-bold text-brand-blue mb-0">150k+</h3>
+                                        <small class="fw-bold">Birds Hatched</small>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="p-3 bg-white rounded-3 shadow-sm">
+                                        <h3 class="fw-bold text-brand-blue mb-0">1k+</h3>
+                                        <small class="fw-bold">Happy Farmers</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SERVICES PAGE -->
+        <section id="page-service" class="page-section">
+            <div class="page-header text-center">
+                <div class="container">
+                    <h1 class="display-4 fw-bold text-uppercase">Our <span class="text-brand-blue">Services</span></h1>
+                    <p class="lead opacity-75">Complete Hatchery, Brooding & Farm Management Solutions</p>
+                </div>
+            </div>
+            <div class="py-5">
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="custom-card p-4 h-100">
+                                <div class="icon-box"><i class="fa-solid fa-egg"></i></div>
+                                <h4 class="fw-bold">Day-Old Hatching & Supply</h4>
+                                <p class="text-muted">Commercial hatching and weekly distribution of broiler chicks, layer chicks, turkey poults, and ducks.</p>
+                                <button onclick="navigateTo('contact')" class="btn btn-link text-brand-blue p-0 fw-bold text-decoration-none">Order Birds <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="custom-card p-4 h-100">
+                                <div class="icon-box"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                                <h4 class="fw-bold">Ventilated Transport Delivery</h4>
+                                <p class="text-muted">Climate-controlled, stress-free transportation of day-old chicks to all states and rural farm sites.</p>
+                                <button onclick="navigateTo('contact')" class="btn btn-link text-brand-blue p-0 fw-bold text-decoration-none">Request Transport <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="custom-card p-4 h-100">
+                                <div class="icon-box"><i class="fa-solid fa-syringe"></i></div>
+                                <h4 class="fw-bold">Vaccination & Hatchery Care</h4>
+                                <p class="text-muted">Marek's and Newcastle disease vaccination protocols administered right at the hatchery level.</p>
+                                <button onclick="navigateTo('contact')" class="btn btn-link text-brand-blue p-0 fw-bold text-decoration-none">Learn More <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="custom-card p-4 h-100">
+                                <div class="icon-box"><i class="fa-solid fa-wheat-awn"></i></div>
+                                <h4 class="fw-bold">Poultry Feed & Starter Mash</h4>
+                                <p class="text-muted">High-protein starter feeds formulated specifically for early-stage chick organ development.</p>
+                                <button onclick="navigateTo('contact')" class="btn btn-link text-brand-blue p-0 fw-bold text-decoration-none">Order Feed <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="custom-card p-4 h-100">
+                                <div class="icon-box"><i class="fa-solid fa-user-doctor"></i></div>
+                                <h4 class="fw-bold">Veterinary Consultation</h4>
+                                <p class="text-muted">On-demand veterinary guidance on brooding temperature, medication schedules, and disease management.</p>
+                                <button onclick="navigateTo('contact')" class="btn btn-link text-brand-blue p-0 fw-bold text-decoration-none">Talk to Vet <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="custom-card p-4 h-100">
+                                <div class="icon-box"><i class="fa-solid fa-house-chimney-window"></i></div>
+                                <h4 class="fw-bold">Farm Setup & Equipment</h4>
+                                <p class="text-muted">Installation of automatic drinkers, feeders, brooder heaters, and poultry cages.</p>
+                                <button onclick="navigateTo('contact')" class="btn btn-link text-brand-blue p-0 fw-bold text-decoration-none">Setup Consultation <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PORTFOLIO PAGE -->
+        <section id="page-portfolio" class="page-section">
+            <div class="page-header text-center">
+                <div class="container">
+                    <h1 class="display-4 fw-bold text-uppercase">Stock <span class="text-brand-blue">Portfolio</span></h1>
+                    <p class="lead opacity-75">Our Available Breeds & Hatchery Catalogue</p>
+                </div>
+            </div>
+            <div class="py-5">
+                <div class="container">
+                    <div class="row g-4">
+                        <!-- Item 1 -->
+                        <div class="col-md-4">
+                            <div class="custom-card">
+                                <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Day-Old Broiler">
+                                <div class="p-4">
+                                    <span class="badge bg-brand-blue mb-2">Broilers</span>
+                                    <h5 class="fw-bold">Cobb 500 Broilers</h5>
+                                    <p class="text-muted small">Fast growth rate, reaches 2.5kg - 3.0kg in 6 weeks with proper feeding.</p>
+                                    <button class="btn btn-dark w-100 btn-sm fw-bold" onclick="navigateTo('contact')">Book Cartons</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="col-md-4">
+                            <div class="custom-card">
+                                <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Turkey Poults">
+                                <div class="p-4">
+                                    <span class="badge bg-brand-blue mb-2">Turkeys</span>
+                                    <h5 class="fw-bold">Foreign White Turkey Poults</h5>
+                                    <p class="text-muted small">Imported strain turkey poults known for massive frame size and weight.</p>
+                                    <button class="btn btn-dark w-100 btn-sm fw-bold" onclick="navigateTo('contact')">Book Cartons</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="col-md-4">
+                            <div class="custom-card">
+                                <img src="https://images.unsplash.com/photo-1598965402089-897ce52e8355?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Day-Old Layer">
+                                <div class="p-4">
+                                    <span class="badge bg-brand-blue mb-2">Layers</span>
+                                    <h5 class="fw-bold">Isa Brown Day-Old Layers</h5>
+                                    <p class="text-muted small">Excellent feed conversion ratio with up to 300+ eggs per layer annually.</p>
+                                    <button class="btn btn-dark w-100 btn-sm fw-bold" onclick="navigateTo('contact')">Book Cartons</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CONTACT PAGE -->
+        <section id="page-contact" class="page-section">
+            <div class="page-header text-center">
+                <div class="container">
+                    <h1 class="display-4 fw-bold text-uppercase">Contact <span class="text-brand-blue">ChuxEmpire</span></h1>
+                    <p class="lead opacity-75">Get In Touch For Orders, Inquiries, and Delivery Schedules</p>
+                </div>
+            </div>
+            <div class="py-5">
+                <div class="container">
+                    <div class="row g-5">
+                        <div class="col-lg-5">
+                            <div class="bg-brand-dark-blue text-white p-4 p-md-5 rounded-4 h-100">
+                                <h3 class="fw-bold mb-4 text-brand-blue">Hatchery Depot</h3>
+                                <div class="d-flex align-items-center mb-4">
+                                    <div class="icon-box bg-white me-3 mb-0" style="width:50px; height:50px; font-size:1.2rem;"><i class="fa-solid fa-phone"></i></div>
+                                    <div>
+                                        <p class="text-white-50 mb-0 small">Call / WhatsApp</p>
+                                        <p class="mb-0 fw-bold">+234 800 248 9367</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-4">
+                                    <div class="icon-box bg-white me-3 mb-0" style="width:50px; height:50px; font-size:1.2rem;"><i class="fa-solid fa-envelope"></i></div>
+                                    <div>
+                                        <p class="text-white-50 mb-0 small">Email Address</p>
+                                        <p class="mb-0 fw-bold">orders@chuxempire.com</p>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center mb-4">
+                                    <div class="icon-box bg-white me-3 mb-0" style="width:50px; height:50px; font-size:1.2rem;"><i class="fa-solid fa-location-dot"></i></div>
+                                    <div>
+                                        <p class="text-white-50 mb-0 small">Hatchery Location</p>
+                                        <p class="mb-0 fw-bold">Poultry Farm Zone, Lagos / Ogun Depot, Nigeria</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-7">
+                            <div class="bg-white p-4 p-md-5 rounded-4 shadow-sm border">
+                                <h3 class="fw-bold mb-4">Place Stock Order / Inquiry</h3>
+                             <form action="https://formspree.io/f/maqrgljk" method="POST">
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label fw-semibold">Full Name</label>
+            <!-- Added name attribute so Formspree receives the data -->
+            <input type="text" name="name" class="form-control" placeholder="John Doe" required>
+        </div>
+        <div class="col-md-6">
+            <label class="form-label fw-semibold">Phone Number</label>
+            <input type="tel" name="phone" class="form-control" placeholder="+234..." required>
+        </div>
+        <div class="col-md-12">
+            <label class="form-label fw-semibold">Select Poultry Product</label>
+            <select name="product" class="form-select">
+                <option value="Day-Old Broilers" selected>Day-Old Broilers</option>
+                <option value="Day-Old Layers">Day-Old Layers</option>
+                <option value="Foreign Turkey Poults">Foreign Turkey Poults</option>
+                <option value="Day-Old Ducks">Day-Old Ducks</option>
+                <option value="Poultry Feed & Accessories">Poultry Feed & Accessories</option>
+            </select>
+        </div>
+        <div class="col-12">
+            <label class="form-label fw-semibold">Quantity Required / Special Instructions</label>
+            <textarea name="message" class="form-control" rows="4" placeholder="Specify number of cartons or birds needed, delivery location, etc..."></textarea>
+        </div>
+        <div class="col-12">
+            <button type="submit" class="btn btn-chux-primary w-100 py-3">Submit Order Inquiry</button>
+        </div>
+    </div>
+</form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="pt-5 pb-3 border-top border-secondary">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4">
+                    <span class="brand-logo text-white d-block mb-3">CHUX<span class="empire-tag">EMPIRE</span></span>
+                    <p class="small text-white-50">ChuxEmpire is a premier hatchery enterprise specializing in healthy day-old chicks, turkey poults, ducks, feed, and poultry farm consulting.</p>
+                </div>
+                <div class="col-lg-2 col-6">
+                    <h6 class="text-white fw-bold mb-3 text-uppercase">Navigation</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a onclick="navigateTo('home')">Home</a></li>
+                        <li class="mb-2"><a onclick="navigateTo('about')">About Us</a></li>
+                        <li class="mb-2"><a onclick="navigateTo('service')">Services</a></li>
+                        <li class="mb-2"><a onclick="navigateTo('portfolio')">Portfolio</a></li>
+                        <li class="mb-2"><a onclick="navigateTo('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-6">
+                    <h6 class="text-white fw-bold mb-3 text-uppercase">Poultry Products</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a onclick="navigateTo('portfolio')">Day-Old Broilers</a></li>
+                        <li class="mb-2"><a onclick="navigateTo('portfolio')">Day-Old Layers</a></li>
+                        <li class="mb-2"><a onclick="navigateTo('portfolio')">Turkey Poults</a></li>
+                        <li class="mb-2"><a onclick="navigateTo('portfolio')">Starter Feeds</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="text-white fw-bold mb-3 text-uppercase">Contact Support</h6>
+                    <p class="small text-white-50 mb-1"><i class="fa-solid fa-envelope text-brand-blue me-2"></i> orders@chuxempire.com</p>
+                    <p class="small text-white-50"><i class="fa-solid fa-phone text-brand-blue me-2"></i> +234 800 248 9367</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center small text-white-50">
+                <p class="mb-0">&copy; 2026 ChuxEmpire. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Page Navigation JavaScript -->
+    <script>
+        function navigateTo(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page-section');
+            pages.forEach(page => page.classList.remove('active'));
+
+            // Show targeted page
+            const selectedPage = document.getElementById(`page-${pageId}`);
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+            }
+
+            // Update Navbar Active State
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            navLinks.forEach(link => link.classList.remove('active'));
+            
+            const activeNav = document.getElementById(`nav-${pageId}`);
+            if (activeNav) {
+                activeNav.classList.add('active');
+            }
+
+            // Collapse Mobile Navbar if open
+            const navbarCollapse = document.getElementById('navbarNav');
+            if (navbarCollapse.classList.contains('show')) {
+                const bsCollapse = new bootstrap.Collapse(navbarCollapse, {toggle: true});
+                bsCollapse.hide();
+            }
+
+            // Scroll to top smooth
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
